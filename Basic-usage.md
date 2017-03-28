@@ -76,3 +76,10 @@ jjv --config cool_config.yaml
 ```
 
 Note that you can use `!include` and `!include-raw` the same way you use it in you job configs.
+
+## Legend
+For generating legend for your graphs, use `--legend` option
+
+```
+jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --legend
+```
