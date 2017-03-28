@@ -31,9 +31,48 @@ maxscale-jekins-jobs/
 Yaml root should be set to `maxscale_jobs`, as this is the directory that contains all the job configs.
 
 ## Export name
-By default, generated graphs will be called `{file_name}_include.svg` for include graph, and `{file_name}_call.svg` for call graph, where `{file_name}` is a name of the first file passed to `--files`. To set specific name for generated, use `--name`. Note that this will replace `{file_name}`, as `_include` or `_call` suffix will still be presented.
+By default, generated graphs will be called `{file_name}_include.svg` for include graph, and `{file_name}_call.svg` for call graph, where `{file_name}` is a name of the first file passed to `--files`.
+
+ To set specific name for generated, use `--name`. Note that this will replace `{file_name}`, as `_include` or `_call` suffix will still be presented.
 
 This will generate test_call.svg
 ```
 jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --name test
 ``
+
+## Rank dir
+Both call and include graphs can be generated in two ways - horizontal and vertical. The default is horizontal.
+
+To change this behavior, use `--rank-dir` parameter. `left-right` will draw the graph horizontally, while `up-down` will draw the graph vertically.
+
+#### Left right
+```
+jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir left-right
+```
+
+#### Up down
+```
+jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir up-down
+```
+
+## Config
+
+If you don't want to specify some common options like yaml root every time by hand, you can move them into config file. The default one is `.jjv_config`, which should be places in the root of the project.
+
+Each option should be written in camel case. Note that setting parameters from cli will completely override the parameters in config.
+
+For example, for setting yaml root and call parameters, use the following config
+```yaml
+yaml_root: maxscale_jobs
+call_parameters:
+    - same-node
+    - node-parameters
+```
+
+You can specify which config to use by using `--config` option
+
+```
+jjv --config cool_config.yaml
+```
+
+Note that you can use `!include` and `!include-raw` the same way you use it in you job configs.
