@@ -2,7 +2,7 @@
 
 Call graph represent jobs calling each other. For example, here job `A` calls job `B`.
 
-```
+```yaml
 - job:
     name: build_all
     builders:
@@ -26,7 +26,7 @@ jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph
 ### Call parameters
 Call parameters is what goes in `trigger-builds` section. For example, in file
 
-```
+```yaml
 - job:
     name: build_all
     builders:
