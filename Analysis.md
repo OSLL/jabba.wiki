@@ -13,7 +13,9 @@ For creating many sets of synonyms, specify each set in curly braces
 jjv --synonyms {same-node, node-parameters} {a, b, c}
 ```
 
-When setting synonyms from config, specify each synonym set in array
+When setting synonyms from config, specify each synonym set in array.
+
+This example will result in the same synonyms sets as the above command.
 
 ```yaml
 # .jjv_config.yaml
@@ -23,5 +25,6 @@ synonyms:
         - same-node
     -
         - a
-        - a
+        - b
+        - c
 ```
