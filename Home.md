@@ -1,8 +1,9 @@
 ## Main page
 
 ### Table of contents
-- Include graph
-- Call graph
+- [Basic usage](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Basic-usage)
+- [Include graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Include-graph)
+- [Call graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Call-graph)
 - Analysis
 - Examples
 - Additional parameters
