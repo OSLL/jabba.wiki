@@ -38,7 +38,7 @@ By default, generated graphs will be called `{file_name}_include.svg` for includ
 This will generate test_call.svg
 ```
 jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --name test
-``
+```
 
 ## Rank dir
 Both call and include graphs can be generated in two ways - horizontal and vertical. The default is horizontal.
