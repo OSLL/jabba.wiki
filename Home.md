@@ -7,3 +7,4 @@
 - [Analysis](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Analysis)
 - Examples
 - Additional parameters
+- [For developers](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/For-developers)
