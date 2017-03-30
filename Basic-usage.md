@@ -16,7 +16,7 @@ For call graph, use `--call-graph`
 ```
 jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs
 ```
-![Call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build.yaml_call.svg)
+![Call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build.png)
 
 Additional information on specific graphs, see [include graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Include-graph) and [call graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Call-graph)
 
@@ -51,13 +51,13 @@ To change this behavior, use `--rank-dir` parameter. `left-right` will draw the 
 jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir left-right
 ```
 
-![Left right call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build.yaml_call.svg)
+![Left right call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build.png)
 
 #### Up down
 ```
 jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir up-down
 ```
-![Up down call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build_up_down.yaml_call.svg)
+![Up down call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build_up_down.png)
 ## Config
 
 If you don't want to specify some common options like yaml root every time by hand, you can move them into config file. The default one is `.jjv_config`, which should be places in the root of the project.
