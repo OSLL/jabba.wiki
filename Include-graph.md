@@ -10,11 +10,7 @@ Include graph represent configs including each other. For example, here `build_a
         - !include 'value.yaml'
 ```
 
-Which will be represented as the following graph.
-
-```
-insert image
-```
+![Basic include graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/examples/include_graph/build_all.png)
 
 ### Generating include graph
 
