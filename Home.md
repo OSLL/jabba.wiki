@@ -4,6 +4,6 @@
 - [Basic usage](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Basic-usage)
 - [Include graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Include-graph)
 - [Call graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Call-graph)
-- Analysis
+- [Analysis](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Analysis)
 - Examples
 - Additional parameters
