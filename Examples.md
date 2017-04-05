@@ -11,10 +11,10 @@ jjv --files maxscale_jobs/build_all.yaml --call-parameters call-order same-node 
 ## Include graph
 Building include graph with legend
 ```
-jjv --files maxscale_jobs/build_all.yaml --legend --include-graph --yaml-root maxscale_jobs/
+jjv --files maxscale_jobs/print_branch_list.yaml --legend --include-graph --yaml-root maxscale_jobs/
 ```
 
-![Include graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/master/docs/examples/advanced/build_all_include.png)
+![Include graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/master/docs/examples/advanced/print_branch_list.png)
 
 ## Analysis
 ### Unused configs
