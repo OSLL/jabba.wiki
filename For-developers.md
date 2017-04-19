@@ -10,6 +10,12 @@ To generate documentation, simply run
 ```
 It will generate `html` docs in `doc/_build/html`. For any other target, such as `PDF` or `Latex` see [additional documentation on Sphinx](http://www.sphinx-doc.org/en/stable/tutorial.html)
 
+## Testing
+
+To run all the tests, run the following command
+```
+./scripts/run_tests.sh
+```
 
 
 ### Unit testing
