@@ -17,7 +17,7 @@ That will be represented as a following graph.
 
 For generating simple call graph from `build_all.yaml` file, use `--call-graph` option
 ```
-jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph
+jabba --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph
 ```
 
 ### Call parameters
@@ -36,7 +36,7 @@ Call parameters is what goes in `trigger-builds` section. For example, in file
 
 For displaying call parameters, use `--call-parameters` option, passing it all call parameters you want to display. For example, if you want to only display `same-node` option, use
 ```
-jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node
+jabba --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node
 ```
 
 ![Call with parameters](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/examples/call_graph/call_graph_with_parameters.png)
@@ -49,21 +49,21 @@ For different call display options, use `--call-display` parameter. Available op
 
 #### None
 ```
-jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node --call-display none
+jabba --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node --call-display none
 ```
 
 ![Display none](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/examples/call_graph/call_graph_with_parameters_display_none.png)
 
 #### Text
 ```
-jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node --call-display text
+jabba --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node --call-display text
 ```
 
 ![Text display](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/examples/call_graph/call_graph_with_parameters_display_text.png)
 
 #### Edge
 ```
-jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node --call-display edge
+jabba --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --call-graph --call-parameters same-node --call-display edge
 ```
 
 ![Edge display](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/examples/call_graph/call_graph_with_parameters_display_edge.png)
