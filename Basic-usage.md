@@ -2,19 +2,19 @@
 ### Files
 To pass files that graphs will be generated for, and that will be considered the "roots" of the graph, use `--files` parameter.
 ```
-jjv --files maxscale_jobs/build.yaml
+jabba --files maxscale_jobs/build.yaml
 ```
 ### Types of graphs
 To actually generate a graph, you need to specify which graph you want. Also, you need to specify the yaml root, which is discussed below.
 
 For include graph, use `--include-graph`
 ```
-jjv --files maxscale_jobs/build.yaml --include-graph --yaml-root maxscale_jobs
+jabba --files maxscale_jobs/build.yaml --include-graph --yaml-root maxscale_jobs
 ```
 
 For call graph, use `--call-graph`
 ```
-jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs
+jabba --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs
 ```
 ![Call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build.png)
 
@@ -38,7 +38,7 @@ By default, generated graphs will be called `{file_name}_include.svg` for includ
 
 This will generate test_call.svg
 ```
-jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --name test
+jabba --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --name test
 ```
 
 ## Rank dir
@@ -48,14 +48,14 @@ To change this behavior, use `--rank-dir` parameter. `left-right` will draw the 
 
 #### Left right
 ```
-jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir left-right
+jabba --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir left-right
 ```
 
 ![Left right call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build.png)
 
 #### Up down
 ```
-jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir up-down
+jabba --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --rank-dir up-down
 ```
 ![Up down call graph](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/build_up_down.png)
 ## Config
@@ -75,7 +75,7 @@ call_parameters:
 You can specify which config to use by using `--config` option
 
 ```
-jjv --config cool_config.yaml
+jabba --config cool_config.yaml
 ```
 
 Note that you can use `!include` and `!include-raw` the same way you use it in you job configs.
@@ -84,7 +84,7 @@ Note that you can use `!include` and `!include-raw` the same way you use it in y
 For generating legend for your graphs, use `--legend` option
 
 ```
-jjv --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --legend
+jabba --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs --legend
 ```
 
 ![Call graph with legend](https://github.com/OSLL/jenkins_job_builder_visualization/blob/issue-52-docs/docs/legend.png)
