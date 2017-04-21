@@ -17,5 +17,5 @@ Include graph represent configs including each other. For example, here `build_a
 For generating simple include graph from `build_all.yaml` file, use --include-graph option
 
 ```
-jjv --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --include-graph
+jabba --files maxscale_jobs/build_all.yaml --yaml-root maxscale_jobs --include-graph
 ```
