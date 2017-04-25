@@ -64,3 +64,6 @@ synonyms:
         - b
         - c
 ```
+
+###  Writing your own analysis functions
+See [analysis extensions](https://github.com/OSLL/jabba/wiki/Analysis-extension)
