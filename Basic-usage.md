@@ -16,7 +16,7 @@ For include graph, use `--include-graph`
 ```
 jabba --files maxscale_jobs/build.yaml --include-graph --yaml-root maxscale_jobs
 ```
-
+![Include graph](https://github.com/OSLL/jabba/blob/master/docs/examples/include_graph/build_all.png)
 For call graph, use `--call-graph`
 ```
 jabba --files maxscale_jobs/build.yaml --call-graph --yaml-root maxscale_jobs
