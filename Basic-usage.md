@@ -1,9 +1,14 @@
 ## Generating graphs
+To generate graphs, you will need to specify three main things
+
+- [root files](https://github.com/OSLL/jabba/wiki/Basic-usage#files)
+- [type of the graph](https://github.com/OSLL/jabba/wiki/Basic-usage#types-of-graphs)
+- [yaml root](https://github.com/OSLL/jabba/wiki/Basic-usage#what-is-yaml-root)
+
+
 ### Files
-To pass files that graphs will be generated for, and that will be considered the "roots" of the graph, use `--files` parameter.
-```
-jabba --files maxscale_jobs/build.yaml
-```
+To specify the files that graphs will be generated for, and that will be considered the "roots" of the graph, use `--files` parameter. All the root files will be marked red on the resulting graph.
+
 ### Types of graphs
 To actually generate a graph, you need to specify which graph you want. Also, you need to specify the yaml root, which is discussed below.
 
