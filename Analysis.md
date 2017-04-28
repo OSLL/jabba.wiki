@@ -1,3 +1,5 @@
+> Please note that `yaml-root` parameter is omited in the examples below for simplicity, but it still needs to be specified.
+
 ## Analysis mode
 To enable analysis mode, use `--analysis` flag. All options for analysis are passed in the format `method:arg1=value:arg2`, where method is the name of the analysis you want to run. You can specify multiple methods per one call.
 
