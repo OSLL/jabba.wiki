@@ -1,7 +1,7 @@
 ## Main page
 
 ### Table of contents
-- [Introduction] (https://github.com/OSLL/jabba/wiki/Introduction)
+- [Introduction](https://github.com/OSLL/jabba/wiki/Introduction)
 - [Basic usage](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Basic-usage)
 - [Include graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Include-graph)
 - [Call graph](https://github.com/OSLL/jenkins_job_builder_visualization/wiki/Call-graph)
